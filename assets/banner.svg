@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Yogesh Kumar, AI Engineer</title>
+  <title id="title">Yogesh Kumar, AI Engineer with 4+ years of experience</title>
   <desc id="desc">I build AI systems people can actually trust. RAG, AI agents, LLM evaluation, voice AI and OCR pipelines.</desc>
 
   <style>
@@ -79,7 +79,7 @@
   <!-- Left: identity -->
   <text x="72" y="84" class="mono prompt">yogesh@github<tspan class="prompt-dim">:~$</tspan> whoami</text>
   <text x="68" y="160" class="sans name">Yogesh Kumar</text>
-  <text x="72" y="206" class="sans role" fill="url(#accent)">AI Engineer · Full-Stack</text>
+  <text x="72" y="206" class="sans role" fill="url(#accent)">AI Engineer · Full-Stack · 4+ years</text>
 
   <g clip-path="url(#typed)">
     <text x="72" y="262" class="mono tagline" textLength="540" lengthAdjust="spacing">I build AI systems people can actually trust.</text>

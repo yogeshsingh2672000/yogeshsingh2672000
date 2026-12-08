@@ -1,12 +1,12 @@
 <a href="https://portfolio-new-one-iota.vercel.app">
-  <img src="./assets/banner.svg" width="100%" alt="Yogesh Kumar, AI Engineer. I build AI systems people can actually trust." />
+  <img src="./assets/banner.svg" width="100%" alt="Yogesh Kumar, AI Engineer with 4+ years of experience. I build AI systems people can actually trust." />
 </a>
 
 <div align="center">
 
 <a href="https://portfolio-new-one-iota.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/yogesh-krr/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0id2hpdGUiLz48dGV4dCB4PSIxMi41IiB5PSIxOC41IiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMwQTY2QzIiPmluPC90ZXh0Pjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>&nbsp;<a href="mailto:yogeshsingh2672000@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;<a href="https://x.com/YogeshKrr"><img src="https://img.shields.io/badge/@YogeshKrr-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" /></a>
 
-📍 Delhi, India &nbsp;·&nbsp; 🌍 Open to AI engineering roles, remote or relocation
+💼 **4+ years of experience** &nbsp;·&nbsp; 📍 Delhi, India &nbsp;·&nbsp; 🌍 Open to AI engineering roles, remote or relocation
 
 </div>
 
@@ -23,7 +23,7 @@ I'm an AI engineer who enjoys the unglamorous half of the work: **making models 
   </tr>
 </table>
 
-## 💼 Experience
+## 💼 Experience · 4+ years
 
 | When | Role | Highlights |
 |---|---|---|
